@@ -48,15 +48,15 @@
 
 # 🗣 데일리 스크럼
 
-- [5월 9일 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---09--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [5월 12일 월요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---12--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [5월 13일 화요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---13--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [5월 14일 수요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---14--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [5월 15일 목요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---15--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [5월 19일 월요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---19--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [5월 20일 화요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---20--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [5월 21일 수요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---21--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [5월 22일 목요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---22--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [5월 23일 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---23--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 9일 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-09%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 12일 월요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-12%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 13일 화요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-13%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 14일 수요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-14%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 15일 목요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-15%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 19일 월요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-19%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 20일 화요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-20%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 21일 수요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-21%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 22일 목요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-22%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [5월 23일 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25%EB%85%84-05%EC%9B%94-23%EC%9D%BC--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 <br>
