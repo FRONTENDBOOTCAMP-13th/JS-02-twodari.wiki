@@ -48,7 +48,7 @@
 
 # 🗣 데일리 스크럼
 
-- [5월 9일 금요일](https://)
+- [5월 9일 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-02-twodari/wiki/25---05---09--%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [5월 12일 월요일]()
 - [5월 13일 화요일]()
 - [5월 14일 수요일]()
