@@ -46,28 +46,17 @@
 
 <br>
 
-# 데일리 스크럼
+# 🗣 데일리 스크럼
 
-<table style="font-size:8px; border-collapse:collapse; width:1%; table-layout:fixed;">
-<tr><th colspan="7" style="padding:0;font-size:9px;">5월</th></tr>
-<tr>
-  <th style="padding:0;width:10px;">S</th><th style="padding:0;width:10px;">M</th><th style="padding:0;width:10px;">T</th><th style="padding:0;width:10px;">W</th><th style="padding:0;width:10px;">T</th><th style="padding:0;width:10px;">F</th><th style="padding:0;width:10px;">S</th>
-</tr>
-<tr>
-  <td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0">1</td><td style="padding:0">2</td><td style="padding:0">3</td>
-</tr>
-<tr>
-  <td style="padding:0">4</td><td style="padding:0">5</td><td style="padding:0">6</td><td style="padding:0">7</td><td style="padding:0">8</td><td style="padding:0"><a href="">9</a></td><td style="padding:0">10</td>
-</tr>
-<tr>
-  <td style="padding:0">11</td><td style="padding:0"><a href="">12</a></td><td style="padding:0"><a href="">13</a></td><td style="padding:0"><a href="">14</a></td><td style="padding:0"><a href="">15</a></td><td style="padding:0">16</td><td style="padding:0">17</td>
-</tr>
-<tr>
-  <td style="padding:0">18</td><td style="padding:0"><a href="">19</a></td><td style="padding:0"><a href="">20</a></td><td style="padding:0"><a href="">21</a></td><td style="padding:0"><a href="">22</a></td><td style="padding:0"><a href="">23</a></td><td style="padding:0">24</td>
-</tr>
-<tr>
-  <td style="padding:0">25</td><td style="padding:0">26</td><td style="padding:0">27</td><td style="padding:0">28</td><td style="padding:0">29</td><td style="padding:0">30</td><td style="padding:0">31</td>
-</tr>
-</table>
+- [5월 9일 금요일](https://)
+- [5월 12일 월요일]()
+- [5월 13일 화요일]()
+- [5월 14일 수요일]()
+- [5월 15일 목요일]()
+- [5월 19일 월요일]()
+- [5월 20일 화요일]()
+- [5월 21일 수요일]()
+- [5월 22일 목요일]()
+- [5월 23일 금요일]()
 
 <br>
